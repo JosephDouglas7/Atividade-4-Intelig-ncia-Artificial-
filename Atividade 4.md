@@ -9,8 +9,9 @@ são confiáveis, aplicar K-Means, agrupamento hierárquico aglomerativo e DBSCA
 ### Instruções claras de execução:
 
 1. Baixar o dataset: [Real_Waste](https://www.kaggle.com/datasets/joebeachcapital/realwaste)
-2. Entrar no link para o notebook virtual: [notebook virtual](https://colab.research.google.com/drive/1xVV7kRLcgDt_kkusL10T32gyx9ouKUj4) 
-3. Fazer upload do dataset para o notebook do colab em formato zip 
+2. Entrar no link para o notebook virtual: [notebook virtual](https://colab.research.google.com/drive/1xVV7kRLcgDt_kkusL10T32gyx9ouKUj4)
+3. Renomear o dataset baixado para RealWaste.zip
+4. Fazer upload do dataset para o notebook do colab em formato zip 
     
 ### Resumo dos principais resultados e da tabela comparativa final  
 
